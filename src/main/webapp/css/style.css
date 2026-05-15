@@ -1,0 +1,55 @@
+.detail-box{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    margin-top:20px;
+}
+
+.cover-detail{
+
+    border-radius:10px;
+
+    margin-bottom:20px;
+}
+
+.detail-table{
+
+    width:100%;
+}
+
+.detail-table td{
+
+    padding:10px;
+
+    border-bottom:1px solid #ddd;
+
+    vertical-align:top;
+}
+
+pre{
+
+    white-space:pre-wrap;
+
+    background:#f4f4f4;
+
+    padding:10px;
+
+    border-radius:5px;
+}
+
+.btn-detail{
+
+    background:#3498db;
+
+    color:white;
+
+    padding:6px 10px;
+
+    text-decoration:none;
+
+    border-radius:5px;
+}
